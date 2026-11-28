@@ -548,27 +548,27 @@
     {
       "hour_count": 24,
       "period": "2026-11-17",
-      "value": 11227418.02
+      "value": 11226541.193
     },
     {
       "hour_count": 24,
       "period": "2026-11-18",
-      "value": 11084868.66
+      "value": 11084709.475
     },
     {
       "hour_count": 24,
       "period": "2026-11-19",
-      "value": 10915384.07
+      "value": 10930646.07
     },
     {
       "hour_count": 24,
       "period": "2026-11-20",
-      "value": 10862710.15
+      "value": 10866527.15
     },
     {
       "hour_count": 24,
       "period": "2026-11-21",
-      "value": 10454663.74
+      "value": 10454667.74
     },
     {
       "hour_count": 24,
@@ -578,22 +578,22 @@
     {
       "hour_count": 24,
       "period": "2026-11-23",
-      "value": 10682447.4
+      "value": 10682442.4
     },
     {
       "hour_count": 24,
       "period": "2026-11-24",
-      "value": 11222744.63
+      "value": 11222750.63
     },
     {
       "hour_count": 24,
       "period": "2026-11-25",
-      "value": 11667766.26
+      "value": 11667875.26
     },
     {
       "hour_count": 24,
       "period": "2026-11-26",
-      "value": 11236475.33
+      "value": 11166496.33
     }
   ],
   "dataset": "generation",
@@ -610,8 +610,8 @@
   "period_count": 119,
   "schema_version": 1,
   "series_id": "EBA.US48-ALL.NG.H",
-  "source_evidence": "data/electricity/official/eia-electricity-f13423bd9686c7fe.json",
-  "source_evidence_sha256": "b4a1e5f3f214f102729b906746ae6e8dd2d0c25298a12a2e1c11e6d31d5fbeb7",
+  "source_evidence": "data/electricity/official/eia-electricity-3f935fb21d244712.json",
+  "source_evidence_sha256": "ce783f0a1a085724daa6918edb85b7d0d8c1adfecf56de71a4e0b61e6aa3b39f",
   "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
   "unit": "megawatthours",
   "weekly": [
@@ -697,12 +697,12 @@
     },
     {
       "day_count": 7,
-      "value": 75823756.198,
+      "value": 75841803.186,
       "week_start": "2026-11-16"
     },
     {
       "day_count": 4,
-      "value": 44809433.62,
+      "value": 44739564.62,
       "week_start": "2026-11-23"
     }
   ]
