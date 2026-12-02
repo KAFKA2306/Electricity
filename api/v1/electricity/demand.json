@@ -2,16 +2,6 @@
   "daily": [
     {
       "hour_count": 24,
-      "period": "2026-08-03",
-      "value": 14063343.496
-    },
-    {
-      "hour_count": 24,
-      "period": "2026-08-04",
-      "value": 14206614.297
-    },
-    {
-      "hour_count": 24,
       "period": "2026-08-05",
       "value": 14336753.225
     },
@@ -373,17 +363,17 @@
     {
       "hour_count": 24,
       "period": "2026-10-16",
-      "value": 11489601.033
+      "value": 11489910.692
     },
     {
       "hour_count": 24,
       "period": "2026-10-17",
-      "value": 10285997.566
+      "value": 10287046.551
     },
     {
       "hour_count": 24,
       "period": "2026-10-18",
-      "value": 9886734.065
+      "value": 9887009.186
     },
     {
       "hour_count": 24,
@@ -543,67 +533,72 @@
     {
       "hour_count": 24,
       "period": "2026-11-19",
-      "value": 11107819.235
+      "value": 11107820.235
     },
     {
       "hour_count": 24,
       "period": "2026-11-20",
-      "value": 10989326.996
+      "value": 10988678.943
     },
     {
       "hour_count": 24,
       "period": "2026-11-21",
-      "value": 10529557.74
+      "value": 10529604.296
     },
     {
       "hour_count": 24,
       "period": "2026-11-22",
-      "value": 10328724.82
+      "value": 10329007.989
     },
     {
       "hour_count": 24,
       "period": "2026-11-23",
-      "value": 10821728.4
+      "value": 10840029.4
     },
     {
       "hour_count": 24,
       "period": "2026-11-24",
-      "value": 11334321.63
+      "value": 11338796.63
     },
     {
       "hour_count": 24,
       "period": "2026-11-25",
-      "value": 11789216.26
+      "value": 11789328.26
     },
     {
       "hour_count": 24,
       "period": "2026-11-26",
-      "value": 11267758.33
+      "value": 11267941.33
     },
     {
       "hour_count": 24,
       "period": "2026-11-27",
-      "value": 10734453.27
+      "value": 10744664.27
     },
     {
       "hour_count": 24,
       "period": "2026-11-28",
-      "value": 10647451.71
+      "value": 10644975.71
     },
     {
       "hour_count": 24,
       "period": "2026-11-29",
-      "value": 10516190.76
+      "value": 10516253.76
     },
     {
-      "hour_count": 20,
+      "hour_count": 24,
       "period": "2026-11-30",
-      "value": 9248909.373
+      "value": 11138071.51
+    },
+    {
+      "hour_count": 24,
+      "period": "2026-12-01",
+      "value": 11672569.16
     }
   ],
   "dataset": "demand",
   "day_boundary": "UTC",
-  "first_period": "2026-08-03",
+  "first_period": "2026-08-05",
   "frequency": "daily",
   "geography": {
     "id": "US48",
@@ -611,18 +606,18 @@
     "name": "United States Lower 48"
   },
   "kind": "actual",
-  "last_period": "2026-11-30",
-  "period_count": 120,
+  "last_period": "2026-12-01",
+  "period_count": 119,
   "schema_version": 1,
   "series_id": "EBA.US48-ALL.D.H",
-  "source_evidence": "data/electricity/official/eia-electricity-3c6439412344a585.json",
-  "source_evidence_sha256": "79808ff23fafe81ebd79d2e85500e0afee17f619caf3805c25551a13191e66e6",
+  "source_evidence": "data/electricity/official/eia-electricity-7752d8a87b785c26.json",
+  "source_evidence_sha256": "4a4112112d106ce863db7d09ee35afa9b4e9db019589cc18d39033534254dd75",
   "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
   "unit": "megawatthours",
   "weekly": [
     {
-      "day_count": 7,
-      "value": 100723407.375,
+      "day_count": 5,
+      "value": 72453449.582,
       "week_start": "2026-08-03"
     },
     {
@@ -672,7 +667,7 @@
     },
     {
       "day_count": 7,
-      "value": 78976659.256,
+      "value": 78978293.021,
       "week_start": "2026-10-12"
     },
     {
@@ -697,17 +692,17 @@
     },
     {
       "day_count": 7,
-      "value": 76674381.059,
+      "value": 76674063.731,
       "week_start": "2026-11-16"
     },
     {
       "day_count": 7,
-      "value": 77111120.36,
+      "value": 77141989.36,
       "week_start": "2026-11-23"
     },
     {
-      "day_count": 1,
-      "value": 9248909.373,
+      "day_count": 2,
+      "value": 22810640.67,
       "week_start": "2026-11-30"
     }
   ]
