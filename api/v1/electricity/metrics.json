@@ -10,7 +10,7 @@
       "qualifier": "sum of complete hourly observations for the UTC day",
       "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
       "unit": "megawatthours",
-      "value": 9351790.925
+      "value": 11368885.446
     },
     {
       "as_of": "2026-12-03",
@@ -22,7 +22,7 @@
       "qualifier": "sum of complete hourly observations for the UTC day",
       "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
       "unit": "megawatthours",
-      "value": 11328870.04
+      "value": 11328792.04
     },
     {
       "as_of": "2026-10",
