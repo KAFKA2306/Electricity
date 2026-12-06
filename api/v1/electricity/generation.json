@@ -2,11 +2,6 @@
   "daily": [
     {
       "hour_count": 24,
-      "period": "2026-08-07",
-      "value": 14644991.387
-    },
-    {
-      "hour_count": 24,
       "period": "2026-08-08",
       "value": 14277987.714
     },
@@ -378,12 +373,12 @@
     {
       "hour_count": 24,
       "period": "2026-10-21",
-      "value": 10573635.472
+      "value": 10573996.546
     },
     {
       "hour_count": 24,
       "period": "2026-10-22",
-      "value": 10600229.108
+      "value": 10600380.196
     },
     {
       "hour_count": 24,
@@ -553,52 +548,57 @@
     {
       "hour_count": 24,
       "period": "2026-11-25",
-      "value": 11694653.294
+      "value": 11694910.489
     },
     {
       "hour_count": 24,
       "period": "2026-11-26",
-      "value": 11191134.33
+      "value": 11191262.14
     },
     {
       "hour_count": 24,
       "period": "2026-11-27",
-      "value": 10694351.27
+      "value": 10720558.27
     },
     {
       "hour_count": 24,
       "period": "2026-11-28",
-      "value": 10616037.71
+      "value": 10621981.71
     },
     {
       "hour_count": 24,
       "period": "2026-11-29",
-      "value": 10450495.76
+      "value": 10451489.76
     },
     {
       "hour_count": 24,
       "period": "2026-11-30",
-      "value": 11086019.51
+      "value": 11088034.51
     },
     {
       "hour_count": 24,
       "period": "2026-12-01",
-      "value": 11555927.01
+      "value": 11557626.01
     },
     {
       "hour_count": 24,
       "period": "2026-12-02",
-      "value": 11421978.43
+      "value": 11425016.43
     },
     {
       "hour_count": 24,
       "period": "2026-12-03",
-      "value": 11328792.04
+      "value": 11332450.04
+    },
+    {
+      "hour_count": 24,
+      "period": "2026-12-04",
+      "value": 11131976.56
     }
   ],
   "dataset": "generation",
   "day_boundary": "UTC",
-  "first_period": "2026-08-07",
+  "first_period": "2026-08-08",
   "frequency": "daily",
   "geography": {
     "id": "US48",
@@ -606,18 +606,18 @@
     "name": "United States Lower 48"
   },
   "kind": "actual",
-  "last_period": "2026-12-03",
+  "last_period": "2026-12-04",
   "period_count": 119,
   "schema_version": 1,
   "series_id": "EBA.US48-ALL.NG.H",
-  "source_evidence": "data/electricity/official/eia-electricity-50ae1b3cb5f17f6e.json",
-  "source_evidence_sha256": "ad50842804c950ace67e9ed711d2d9e105f297127926c0e577593b53cf271f84",
+  "source_evidence": "data/electricity/official/eia-electricity-5761f703d5680fc6.json",
+  "source_evidence_sha256": "0c9d993e1e44ada91c2c24becede0317fc5e867a108d2f224747371562933a4b",
   "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
   "unit": "megawatthours",
   "weekly": [
     {
-      "day_count": 3,
-      "value": 42929217.637,
+      "day_count": 2,
+      "value": 28284226.25,
       "week_start": "2026-08-03"
     },
     {
@@ -672,7 +672,7 @@
     },
     {
       "day_count": 7,
-      "value": 72538005.019,
+      "value": 72538517.181,
       "week_start": "2026-10-19"
     },
     {
@@ -697,12 +697,12 @@
     },
     {
       "day_count": 7,
-      "value": 76610224.336,
+      "value": 76643754.341,
       "week_start": "2026-11-23"
     },
     {
-      "day_count": 4,
-      "value": 45392716.99,
+      "day_count": 5,
+      "value": 56535103.55,
       "week_start": "2026-11-30"
     }
   ]
