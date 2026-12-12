@@ -2,11 +2,6 @@
   "daily": [
     {
       "hour_count": 24,
-      "period": "2026-08-13",
-      "value": -274246.0
-    },
-    {
-      "hour_count": 24,
       "period": "2026-08-14",
       "value": -277011.0
     },
@@ -558,17 +553,17 @@
     {
       "hour_count": 24,
       "period": "2026-12-02",
-      "value": -27866.0
+      "value": -27870.0
     },
     {
       "hour_count": 24,
       "period": "2026-12-03",
-      "value": -101322.0
+      "value": -101415.0
     },
     {
       "hour_count": 24,
       "period": "2026-12-04",
-      "value": -85585.0
+      "value": -85862.0
     },
     {
       "hour_count": 24,
@@ -583,22 +578,27 @@
     {
       "hour_count": 24,
       "period": "2026-12-07",
-      "value": -103046.0
+      "value": -103045.0
     },
     {
       "hour_count": 24,
       "period": "2026-12-08",
-      "value": -128047.0
+      "value": -127931.0
     },
     {
       "hour_count": 24,
       "period": "2026-12-09",
-      "value": -94530.0
+      "value": -95516.0
+    },
+    {
+      "hour_count": 24,
+      "period": "2026-12-10",
+      "value": -93028.0
     }
   ],
   "dataset": "interchange",
   "day_boundary": "UTC",
-  "first_period": "2026-08-13",
+  "first_period": "2026-08-14",
   "frequency": "daily",
   "geography": {
     "id": "US48",
@@ -606,18 +606,18 @@
     "name": "United States Lower 48"
   },
   "kind": "actual",
-  "last_period": "2026-12-09",
+  "last_period": "2026-12-10",
   "period_count": 119,
   "schema_version": 1,
   "series_id": "EBA.US48-ALL.TI.H",
-  "source_evidence": "data/electricity/official/eia-electricity-df752cc7cb23a3b7.json",
-  "source_evidence_sha256": "b91d7196c97ad7dcd09883eaeacd64b09c396f400c5b565777b1c1fc8b793694",
+  "source_evidence": "data/electricity/official/eia-electricity-44109d40b8d91b3e.json",
+  "source_evidence_sha256": "119d1dd5d4249391f5db61d66d110936d8cfb7b629232a9987bad9e8347cc3bf",
   "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
   "unit": "megawatthours",
   "weekly": [
     {
-      "day_count": 4,
-      "value": -1161752.0,
+      "day_count": 3,
+      "value": -887506.0,
       "week_start": "2026-08-10"
     },
     {
@@ -697,12 +697,12 @@
     },
     {
       "day_count": 7,
-      "value": -545744.0,
+      "value": -546118.0,
       "week_start": "2026-11-30"
     },
     {
-      "day_count": 3,
-      "value": -325623.0,
+      "day_count": 4,
+      "value": -419520.0,
       "week_start": "2026-12-07"
     }
   ]
