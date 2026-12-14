@@ -2,11 +2,6 @@
   "daily": [
     {
       "hour_count": 24,
-      "period": "2026-08-15",
-      "value": 14000330.644
-    },
-    {
-      "hour_count": 24,
       "period": "2026-08-16",
       "value": 13891816.824
     },
@@ -548,12 +543,12 @@
     {
       "hour_count": 24,
       "period": "2026-12-02",
-      "value": 11565652.369
+      "value": 11565421.437
     },
     {
       "hour_count": 24,
       "period": "2026-12-03",
-      "value": 11465848.04
+      "value": 11466205.781
     },
     {
       "hour_count": 24,
@@ -563,12 +558,12 @@
     {
       "hour_count": 24,
       "period": "2026-12-05",
-      "value": 10794399.737
+      "value": 10812327.737
     },
     {
       "hour_count": 24,
       "period": "2026-12-06",
-      "value": 10681218.949
+      "value": 10684863.949
     },
     {
       "hour_count": 24,
@@ -588,22 +583,27 @@
     {
       "hour_count": 24,
       "period": "2026-12-10",
-      "value": 11657555.89
+      "value": 11657898.89
     },
     {
       "hour_count": 24,
       "period": "2026-12-11",
-      "value": 11653922.66
+      "value": 11654229.66
+    },
+    {
+      "hour_count": 24,
+      "period": "2026-12-12",
+      "value": 11321513.16
     },
     {
       "hour_count": 20,
-      "period": "2026-12-12",
-      "value": 9518093.17
+      "period": "2026-12-13",
+      "value": 9148544.06
     }
   ],
   "dataset": "demand",
   "day_boundary": "UTC",
-  "first_period": "2026-08-15",
+  "first_period": "2026-08-16",
   "frequency": "daily",
   "geography": {
     "id": "US48",
@@ -611,18 +611,18 @@
     "name": "United States Lower 48"
   },
   "kind": "actual",
-  "last_period": "2026-12-12",
+  "last_period": "2026-12-13",
   "period_count": 120,
   "schema_version": 1,
   "series_id": "EBA.US48-ALL.D.H",
-  "source_evidence": "data/electricity/official/eia-electricity-556ce80713053932.json",
-  "source_evidence_sha256": "920841209a56330488e0c490758119d4bc91b5f63b251482c230f756bdae100f",
+  "source_evidence": "data/electricity/official/eia-electricity-d08c96a694fac670.json",
+  "source_evidence_sha256": "5ca836cd0e8c187ac3df5ee6fb87fd64851311e0bab91b8d5db87ed8b1cc3bfc",
   "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
   "unit": "megawatthours",
   "weekly": [
     {
-      "day_count": 2,
-      "value": 27892147.468,
+      "day_count": 1,
+      "value": 13891816.824,
       "week_start": "2026-08-10"
     },
     {
@@ -702,12 +702,12 @@
     },
     {
       "day_count": 7,
-      "value": 78614338.144,
+      "value": 78636037.953,
       "week_start": "2026-11-30"
     },
     {
-      "day_count": 6,
-      "value": 67505309.33,
+      "day_count": 7,
+      "value": 78457923.38,
       "week_start": "2026-12-07"
     }
   ]
