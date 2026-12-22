@@ -5,28 +5,30 @@
   "planned": {
     "by_technology_net_summer_mw": {
       "All Other": 133.3,
-      "Batteries": 64349.00000000001,
+      "Batteries": 66291.0,
       "Conventional Hydroelectric": 349.10000000000036,
       "Geothermal": 80.7,
       "Hydroelectric Pumped Storage": 2600.0,
-      "Landfill Gas": 25.000000000000007,
+      "Landfill Gas": 23.400000000000006,
       "Municipal Solid Waste": 15.0,
-      "Natural Gas Fired Combined Cycle": 43099.900000000016,
-      "Natural Gas Fired Combustion Turbine": 20715.8,
-      "Natural Gas Internal Combustion Engine": 942.7000000000002,
+      "Natural Gas Fired Combined Cycle": 43891.900000000016,
+      "Natural Gas Fired Combustion Turbine": 21099.7,
+      "Natural Gas Internal Combustion Engine": 930.2000000000002,
       "Natural Gas Steam Turbine": 8.0,
       "Nuclear": 4810.1,
       "Offshore Wind Turbine": 4374.0,
-      "Onshore Wind Turbine": 17502.0,
-      "Other Waste Biomass": 160.00000000000003,
-      "Petroleum Liquids": 147.2,
-      "Solar Photovoltaic": 121205.70000000001,
+      "Onshore Wind Turbine": 18756.0,
+      "Other Natural Gas": 806.2,
+      "Other Waste Biomass": 162.00000000000003,
+      "Petroleum Liquids": 170.6,
+      "Solar Photovoltaic": 122183.1,
       "Solar Thermal without Energy Storage": 200.0,
-      "Unknown": 500.0
+      "Unknown": 500.0,
+      "Wood/Wood Waste Biomass": 70.0
     },
-    "generator_count": 2326,
-    "nameplate_capacity_mw": 288484.5,
-    "net_summer_capacity_mw": 281217.5
+    "generator_count": 2397,
+    "nameplate_capacity_mw": 294979.1,
+    "net_summer_capacity_mw": 287454.3
   },
   "retired": {
     "by_technology_net_summer_mw": {
@@ -49,18 +51,18 @@
       "Other Natural Gas": 65.99999999999997,
       "Other Waste Biomass": 347.30000000000007,
       "Petroleum Coke": 435.6,
-      "Petroleum Liquids": 23248.39999999982,
+      "Petroleum Liquids": 23344.89999999982,
       "Solar Photovoltaic": 117.60000000000001,
       "Solar Thermal without Energy Storage": 313.0,
       "Wood/Wood Waste Biomass": 3032.999999999999
     },
-    "generator_count": 7327,
-    "nameplate_capacity_mw": 299049.9,
-    "net_summer_capacity_mw": 266072.0
+    "generator_count": 7330,
+    "nameplate_capacity_mw": 299220.0,
+    "net_summer_capacity_mw": 266168.5
   },
   "schema_version": 1,
-  "source_evidence": "data/electricity/official/eia-electricity-8ec018174680cae7.json",
-  "source_evidence_sha256": "e93e7e2e6c7c89ea35479444e512aecd32085ae23e866441818a39ac05baa994",
-  "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+  "source_evidence": "data/electricity/official/eia-electricity-46295bf3ea033e99.json",
+  "source_evidence_sha256": "d89f7c901760417b1c0df65f15959ee7f70ca9f1bdb7892648298839491a4da6",
+  "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx",
   "unit": "MW"
 }

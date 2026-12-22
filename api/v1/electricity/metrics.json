@@ -10,7 +10,7 @@
       "qualifier": "sum of complete hourly observations for the UTC day",
       "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
       "unit": "megawatthours",
-      "value": 9719624.361
+      "value": 11716959.154
     },
     {
       "as_of": "2026-12-20",
@@ -22,31 +22,31 @@
       "qualifier": "sum of complete hourly observations for the UTC day",
       "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
       "unit": "megawatthours",
-      "value": 11514790.23
+      "value": 11514901.23
     },
     {
-      "as_of": "2026-10",
+      "as_of": "2026-11",
       "geography": "United States and Puerto Rico where reported",
       "metric": "operating_net_summer_capacity",
       "period": "monthly reported inventory",
       "product": "EIA-860M operating generators",
       "provider": "U.S. Energy Information Administration",
       "qualifier": "reported operating net summer capacity; not a forecast",
-      "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx",
       "unit": "MW",
-      "value": 1328866.2
+      "value": 1333611.7
     },
     {
-      "as_of": "2026-10",
+      "as_of": "2026-11",
       "geography": "United States and Puerto Rico where reported",
       "metric": "planned_net_summer_capacity",
       "period": "monthly reported inventory",
       "product": "EIA-860M planned generators",
       "provider": "U.S. Energy Information Administration",
       "qualifier": "reported planned capacity; kept separate from operating capacity",
-      "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx",
       "unit": "MW",
-      "value": 281217.5
+      "value": 287454.3
     }
   ],
   "schema_version": 1
