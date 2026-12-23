@@ -9,11 +9,6 @@
       "daily": [
         {
           "hour_count": 24,
-          "period": "2026-08-24",
-          "value": 2136041.0
-        },
-        {
-          "hour_count": 24,
           "period": "2026-08-25",
           "value": 2246792.0
         },
@@ -600,12 +595,17 @@
         {
           "hour_count": 24,
           "period": "2026-12-20",
-          "value": 1693724.0
+          "value": 1693712.0
+        },
+        {
+          "hour_count": 24,
+          "period": "2026-12-21",
+          "value": 1577011.0
         }
       ],
       "dataset": "generation-col",
       "day_boundary": "UTC",
-      "first_period": "2026-08-24",
+      "first_period": "2026-08-25",
       "frequency": "daily",
       "geography": {
         "id": "US48",
@@ -613,7 +613,7 @@
         "name": "United States Lower 48"
       },
       "kind": "actual",
-      "last_period": "2026-12-20",
+      "last_period": "2026-12-21",
       "period_count": 119,
       "schema_version": 1,
       "series_id": "EBA.US48-ALL.NG.COL.H",
@@ -621,8 +621,8 @@
       "unit": "megawatthours",
       "weekly": [
         {
-          "day_count": 7,
-          "value": 16047439.0,
+          "day_count": 6,
+          "value": 13911398.0,
           "week_start": "2026-08-24"
         },
         {
@@ -702,18 +702,18 @@
         },
         {
           "day_count": 7,
-          "value": 13166147.0,
+          "value": 13166135.0,
           "week_start": "2026-12-14"
+        },
+        {
+          "day_count": 1,
+          "value": 1577011.0,
+          "week_start": "2026-12-21"
         }
       ]
     },
     "NG": {
       "daily": [
-        {
-          "hour_count": 24,
-          "period": "2026-08-24",
-          "value": 5913856.0
-        },
         {
           "hour_count": 24,
           "period": "2026-08-25",
@@ -1262,27 +1262,27 @@
         {
           "hour_count": 24,
           "period": "2026-12-12",
-          "value": 3891450.0
+          "value": 3891348.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-13",
-          "value": 4171862.0
+          "value": 4171798.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-14",
-          "value": 4674103.0
+          "value": 4677937.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-15",
-          "value": 4944205.0
+          "value": 4946035.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-16",
-          "value": 4829672.0
+          "value": 4829670.0
         },
         {
           "hour_count": 24,
@@ -1302,12 +1302,17 @@
         {
           "hour_count": 24,
           "period": "2026-12-20",
-          "value": 4559202.0
+          "value": 4559610.0
+        },
+        {
+          "hour_count": 24,
+          "period": "2026-12-21",
+          "value": 4414630.0
         }
       ],
       "dataset": "generation-ng",
       "day_boundary": "UTC",
-      "first_period": "2026-08-24",
+      "first_period": "2026-08-25",
       "frequency": "daily",
       "geography": {
         "id": "US48",
@@ -1315,7 +1320,7 @@
         "name": "United States Lower 48"
       },
       "kind": "actual",
-      "last_period": "2026-12-20",
+      "last_period": "2026-12-21",
       "period_count": 119,
       "schema_version": 1,
       "series_id": "EBA.US48-ALL.NG.NG.H",
@@ -1323,8 +1328,8 @@
       "unit": "megawatthours",
       "weekly": [
         {
-          "day_count": 7,
-          "value": 42473031.0,
+          "day_count": 6,
+          "value": 36559175.0,
           "week_start": "2026-08-24"
         },
         {
@@ -1399,23 +1404,23 @@
         },
         {
           "day_count": 7,
-          "value": 31375554.0,
+          "value": 31375388.0,
           "week_start": "2026-12-07"
         },
         {
           "day_count": 7,
-          "value": 34099500.0,
+          "value": 34105570.0,
           "week_start": "2026-12-14"
+        },
+        {
+          "day_count": 1,
+          "value": 4414630.0,
+          "week_start": "2026-12-21"
         }
       ]
     },
     "NUC": {
       "daily": [
-        {
-          "hour_count": 24,
-          "period": "2026-08-24",
-          "value": 2300987.0
-        },
         {
           "hour_count": 24,
           "period": "2026-08-25",
@@ -2005,11 +2010,16 @@
           "hour_count": 24,
           "period": "2026-12-20",
           "value": 2318264.0
+        },
+        {
+          "hour_count": 24,
+          "period": "2026-12-21",
+          "value": 2327906.0
         }
       ],
       "dataset": "generation-nuc",
       "day_boundary": "UTC",
-      "first_period": "2026-08-24",
+      "first_period": "2026-08-25",
       "frequency": "daily",
       "geography": {
         "id": "US48",
@@ -2017,7 +2027,7 @@
         "name": "United States Lower 48"
       },
       "kind": "actual",
-      "last_period": "2026-12-20",
+      "last_period": "2026-12-21",
       "period_count": 119,
       "schema_version": 1,
       "series_id": "EBA.US48-ALL.NG.NUC.H",
@@ -2025,8 +2035,8 @@
       "unit": "megawatthours",
       "weekly": [
         {
-          "day_count": 7,
-          "value": 16026900.0,
+          "day_count": 6,
+          "value": 13725913.0,
           "week_start": "2026-08-24"
         },
         {
@@ -2108,16 +2118,16 @@
           "day_count": 7,
           "value": 16115217.0,
           "week_start": "2026-12-14"
+        },
+        {
+          "day_count": 1,
+          "value": 2327906.0,
+          "week_start": "2026-12-21"
         }
       ]
     },
     "OIL": {
       "daily": [
-        {
-          "hour_count": 24,
-          "period": "2026-08-24",
-          "value": 12898.0
-        },
         {
           "hour_count": 24,
           "period": "2026-08-25",
@@ -2671,7 +2681,7 @@
         {
           "hour_count": 24,
           "period": "2026-12-13",
-          "value": 7981.0
+          "value": 7982.0
         },
         {
           "hour_count": 24,
@@ -2707,11 +2717,16 @@
           "hour_count": 24,
           "period": "2026-12-20",
           "value": 9026.0
+        },
+        {
+          "hour_count": 24,
+          "period": "2026-12-21",
+          "value": 9873.0
         }
       ],
       "dataset": "generation-oil",
       "day_boundary": "UTC",
-      "first_period": "2026-08-24",
+      "first_period": "2026-08-25",
       "frequency": "daily",
       "geography": {
         "id": "US48",
@@ -2719,7 +2734,7 @@
         "name": "United States Lower 48"
       },
       "kind": "actual",
-      "last_period": "2026-12-20",
+      "last_period": "2026-12-21",
       "period_count": 119,
       "schema_version": 1,
       "series_id": "EBA.US48-ALL.NG.OIL.H",
@@ -2727,8 +2742,8 @@
       "unit": "megawatthours",
       "weekly": [
         {
-          "day_count": 7,
-          "value": 101820.0,
+          "day_count": 6,
+          "value": 88922.0,
           "week_start": "2026-08-24"
         },
         {
@@ -2803,23 +2818,23 @@
         },
         {
           "day_count": 7,
-          "value": 57380.0,
+          "value": 57381.0,
           "week_start": "2026-12-07"
         },
         {
           "day_count": 7,
           "value": 107486.0,
           "week_start": "2026-12-14"
+        },
+        {
+          "day_count": 1,
+          "value": 9873.0,
+          "week_start": "2026-12-21"
         }
       ]
     },
     "OTH": {
       "daily": [
-        {
-          "hour_count": 24,
-          "period": "2026-08-24",
-          "value": 162338.0
-        },
         {
           "hour_count": 24,
           "period": "2026-08-25",
@@ -3368,22 +3383,22 @@
         {
           "hour_count": 24,
           "period": "2026-12-12",
-          "value": 147185.0
+          "value": 147162.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-13",
-          "value": 145994.0
+          "value": 145982.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-14",
-          "value": 137291.0
+          "value": 142517.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-15",
-          "value": 140656.0
+          "value": 142849.0
         },
         {
           "hour_count": 24,
@@ -3409,11 +3424,16 @@
           "hour_count": 24,
           "period": "2026-12-20",
           "value": 178095.0
+        },
+        {
+          "hour_count": 24,
+          "period": "2026-12-21",
+          "value": 168480.0
         }
       ],
       "dataset": "generation-oth",
       "day_boundary": "UTC",
-      "first_period": "2026-08-24",
+      "first_period": "2026-08-25",
       "frequency": "daily",
       "geography": {
         "id": "US48",
@@ -3421,7 +3441,7 @@
         "name": "United States Lower 48"
       },
       "kind": "actual",
-      "last_period": "2026-12-20",
+      "last_period": "2026-12-21",
       "period_count": 119,
       "schema_version": 1,
       "series_id": "EBA.US48-ALL.NG.OTH.H",
@@ -3429,8 +3449,8 @@
       "unit": "megawatthours",
       "weekly": [
         {
-          "day_count": 7,
-          "value": 1197960.0,
+          "day_count": 6,
+          "value": 1035622.0,
           "week_start": "2026-08-24"
         },
         {
@@ -3505,23 +3525,23 @@
         },
         {
           "day_count": 7,
-          "value": 1124568.0,
+          "value": 1124533.0,
           "week_start": "2026-12-07"
         },
         {
           "day_count": 7,
-          "value": 1116919.0,
+          "value": 1124338.0,
           "week_start": "2026-12-14"
+        },
+        {
+          "day_count": 1,
+          "value": 168480.0,
+          "week_start": "2026-12-21"
         }
       ]
     },
     "SUN": {
       "daily": [
-        {
-          "hour_count": 24,
-          "period": "2026-08-24",
-          "value": 1188354.0
-        },
         {
           "hour_count": 24,
           "period": "2026-08-25",
@@ -4070,17 +4090,17 @@
         {
           "hour_count": 24,
           "period": "2026-12-12",
-          "value": 621515.0
+          "value": 621558.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-13",
-          "value": 423197.0
+          "value": 423195.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-14",
-          "value": 458327.0
+          "value": 459973.0
         },
         {
           "hour_count": 24,
@@ -4111,11 +4131,16 @@
           "hour_count": 24,
           "period": "2026-12-20",
           "value": 605455.0
+        },
+        {
+          "hour_count": 24,
+          "period": "2026-12-21",
+          "value": 525725.0
         }
       ],
       "dataset": "generation-sun",
       "day_boundary": "UTC",
-      "first_period": "2026-08-24",
+      "first_period": "2026-08-25",
       "frequency": "daily",
       "geography": {
         "id": "US48",
@@ -4123,7 +4148,7 @@
         "name": "United States Lower 48"
       },
       "kind": "actual",
-      "last_period": "2026-12-20",
+      "last_period": "2026-12-21",
       "period_count": 119,
       "schema_version": 1,
       "series_id": "EBA.US48-ALL.NG.SUN.H",
@@ -4131,8 +4156,8 @@
       "unit": "megawatthours",
       "weekly": [
         {
-          "day_count": 7,
-          "value": 7701580.0,
+          "day_count": 6,
+          "value": 6513226.0,
           "week_start": "2026-08-24"
         },
         {
@@ -4207,23 +4232,23 @@
         },
         {
           "day_count": 7,
-          "value": 4134474.0,
+          "value": 4134515.0,
           "week_start": "2026-12-07"
         },
         {
           "day_count": 7,
-          "value": 4266532.0,
+          "value": 4268178.0,
           "week_start": "2026-12-14"
+        },
+        {
+          "day_count": 1,
+          "value": 525725.0,
+          "week_start": "2026-12-21"
         }
       ]
     },
     "UNK": {
       "daily": [
-        {
-          "hour_count": 24,
-          "period": "2026-08-24",
-          "value": 0.0
-        },
         {
           "hour_count": 24,
           "period": "2026-08-25",
@@ -4813,11 +4838,16 @@
           "hour_count": 24,
           "period": "2026-12-20",
           "value": 0.0
+        },
+        {
+          "hour_count": 24,
+          "period": "2026-12-21",
+          "value": 0.0
         }
       ],
       "dataset": "generation-unk",
       "day_boundary": "UTC",
-      "first_period": "2026-08-24",
+      "first_period": "2026-08-25",
       "frequency": "daily",
       "geography": {
         "id": "US48",
@@ -4825,7 +4855,7 @@
         "name": "United States Lower 48"
       },
       "kind": "actual",
-      "last_period": "2026-12-20",
+      "last_period": "2026-12-21",
       "period_count": 119,
       "schema_version": 1,
       "series_id": "EBA.US48-ALL.NG.UNK.H",
@@ -4833,7 +4863,7 @@
       "unit": "megawatthours",
       "weekly": [
         {
-          "day_count": 7,
+          "day_count": 6,
           "value": 0.0,
           "week_start": "2026-08-24"
         },
@@ -4916,16 +4946,16 @@
           "day_count": 7,
           "value": 0.0,
           "week_start": "2026-12-14"
+        },
+        {
+          "day_count": 1,
+          "value": 0.0,
+          "week_start": "2026-12-21"
         }
       ]
     },
     "WAT": {
       "daily": [
-        {
-          "hour_count": 24,
-          "period": "2026-08-24",
-          "value": 580535.0
-        },
         {
           "hour_count": 24,
           "period": "2026-08-25",
@@ -5474,22 +5504,22 @@
         {
           "hour_count": 24,
           "period": "2026-12-12",
-          "value": 594614.0
+          "value": 594873.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-13",
-          "value": 592658.0
+          "value": 592844.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-14",
-          "value": 619973.0
+          "value": 620025.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-15",
-          "value": 619562.0
+          "value": 619584.0
         },
         {
           "hour_count": 24,
@@ -5499,27 +5529,32 @@
         {
           "hour_count": 24,
           "period": "2026-12-17",
-          "value": 638099.0
+          "value": 638100.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-18",
-          "value": 608659.0
+          "value": 608657.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-19",
-          "value": 565074.0
+          "value": 565072.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-20",
-          "value": 596061.0
+          "value": 596167.0
+        },
+        {
+          "hour_count": 24,
+          "period": "2026-12-21",
+          "value": 580054.0
         }
       ],
       "dataset": "generation-wat",
       "day_boundary": "UTC",
-      "first_period": "2026-08-24",
+      "first_period": "2026-08-25",
       "frequency": "daily",
       "geography": {
         "id": "US48",
@@ -5527,7 +5562,7 @@
         "name": "United States Lower 48"
       },
       "kind": "actual",
-      "last_period": "2026-12-20",
+      "last_period": "2026-12-21",
       "period_count": 119,
       "schema_version": 1,
       "series_id": "EBA.US48-ALL.NG.WAT.H",
@@ -5535,8 +5570,8 @@
       "unit": "megawatthours",
       "weekly": [
         {
-          "day_count": 7,
-          "value": 4111222.0,
+          "day_count": 6,
+          "value": 3530687.0,
           "week_start": "2026-08-24"
         },
         {
@@ -5611,23 +5646,23 @@
         },
         {
           "day_count": 7,
-          "value": 4416033.0,
+          "value": 4416478.0,
           "week_start": "2026-12-07"
         },
         {
           "day_count": 7,
-          "value": 4317303.0,
+          "value": 4317480.0,
           "week_start": "2026-12-14"
+        },
+        {
+          "day_count": 1,
+          "value": 580054.0,
+          "week_start": "2026-12-21"
         }
       ]
     },
     "WND": {
       "daily": [
-        {
-          "hour_count": 24,
-          "period": "2026-08-24",
-          "value": 1059788.0
-        },
         {
           "hour_count": 24,
           "period": "2026-08-25",
@@ -6176,12 +6211,12 @@
         {
           "hour_count": 24,
           "period": "2026-12-12",
-          "value": 2200246.0
+          "value": 2200288.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-13",
-          "value": 1695084.0
+          "value": 1695021.0
         },
         {
           "hour_count": 24,
@@ -6217,11 +6252,16 @@
           "hour_count": 24,
           "period": "2026-12-20",
           "value": 1511818.0
+        },
+        {
+          "hour_count": 24,
+          "period": "2026-12-21",
+          "value": 1870084.0
         }
       ],
       "dataset": "generation-wnd",
       "day_boundary": "UTC",
-      "first_period": "2026-08-24",
+      "first_period": "2026-08-25",
       "frequency": "daily",
       "geography": {
         "id": "US48",
@@ -6229,7 +6269,7 @@
         "name": "United States Lower 48"
       },
       "kind": "actual",
-      "last_period": "2026-12-20",
+      "last_period": "2026-12-21",
       "period_count": 119,
       "schema_version": 1,
       "series_id": "EBA.US48-ALL.NG.WND.H",
@@ -6237,8 +6277,8 @@
       "unit": "megawatthours",
       "weekly": [
         {
-          "day_count": 7,
-          "value": 7157557.0,
+          "day_count": 6,
+          "value": 6097769.0,
           "week_start": "2026-08-24"
         },
         {
@@ -6313,13 +6353,18 @@
         },
         {
           "day_count": 7,
-          "value": 11005848.0,
+          "value": 11005827.0,
           "week_start": "2026-12-07"
         },
         {
           "day_count": 7,
           "value": 10146420.0,
           "week_start": "2026-12-14"
+        },
+        {
+          "day_count": 1,
+          "value": 1870084.0,
+          "week_start": "2026-12-21"
         }
       ]
     }
@@ -6332,33 +6377,33 @@
   "kind": "actual",
   "latest": {
     "by_fuel_mwh": {
-      "COL": 1693724.0,
-      "NG": 4559202.0,
-      "NUC": 2318264.0,
-      "OIL": 9026.0,
-      "OTH": 178095.0,
-      "SUN": 605455.0,
+      "COL": 1577011.0,
+      "NG": 4414630.0,
+      "NUC": 2327906.0,
+      "OIL": 9873.0,
+      "OTH": 168480.0,
+      "SUN": 525725.0,
       "UNK": 0.0,
-      "WAT": 596061.0,
-      "WND": 1511818.0
+      "WAT": 580054.0,
+      "WND": 1870084.0
     },
-    "period": "2026-12-20",
+    "period": "2026-12-21",
     "share": {
-      "COL": 0.14764439,
-      "NG": 0.39743228,
-      "NUC": 0.20208645,
-      "OIL": 0.00078681,
-      "OTH": 0.0155248,
-      "SUN": 0.05277839,
+      "COL": 0.13744497,
+      "NG": 0.38475869,
+      "NUC": 0.2028895,
+      "OIL": 0.00086048,
+      "OTH": 0.01468394,
+      "SUN": 0.04581975,
       "UNK": 0.0,
-      "WAT": 0.05195951,
-      "WND": 0.13178738
+      "WAT": 0.05055482,
+      "WND": 0.16298785
     },
-    "total_mwh": 11471645.0
+    "total_mwh": 11473763.0
   },
   "schema_version": 1,
-  "source_evidence": "data/electricity/official/eia-electricity-46295bf3ea033e99.json",
-  "source_evidence_sha256": "d89f7c901760417b1c0df65f15959ee7f70ca9f1bdb7892648298839491a4da6",
+  "source_evidence": "data/electricity/official/eia-electricity-beb6b4d7eca7865a.json",
+  "source_evidence_sha256": "87a4b7bbf5f15913a3d123ecb04cf53cdc75dfa63286530cf3dc1f3284e6ffc7",
   "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
   "unit": "megawatthours"
 }
