@@ -1,6 +1,6 @@
 # EIA petroleum data API v1
 
-`data/official/` は、U.S. Energy Information Administration (EIA) の公式公開表から確認した事実データを、取得時点のprovenance付きsnapshotとして保存します。既存の `data/oil.csv` と yfinance 系コードは過去の探索分析として残し、この公式データ層とは混ぜません。
+`data/official/` は、U.S. Energy Information Administration (EIA) の公式公開表から確認した事実データを、取得時点のprovenance付きsnapshotとして保存します。原油・エネルギー関連株の yfinance 取得物 `data/oil.csv` は削除しました。残る yfinance 系コード（`src/tmp.py`）は過去の探索分析であり、この公式データ層とは混ぜません。
 
 ## 現在の収録範囲
 
