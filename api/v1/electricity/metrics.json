@@ -1,7 +1,7 @@
 {
   "observations": [
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "geography": "US48",
       "metric": "electricity_demand",
       "period": "daily actual",
@@ -10,10 +10,10 @@
       "qualifier": "sum of complete hourly observations for the UTC day",
       "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
       "unit": "megawatthours",
-      "value": 11687242.16
+      "value": 11589770.532
     },
     {
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-25",
       "geography": "US48",
       "metric": "net_generation",
       "period": "daily actual",
@@ -22,7 +22,7 @@
       "qualifier": "sum of complete hourly observations for the UTC day",
       "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
       "unit": "megawatthours",
-      "value": 11632938.65
+      "value": 11479058.24
     },
     {
       "as_of": "2026-11",
