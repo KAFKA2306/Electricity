@@ -595,12 +595,12 @@
         {
           "hour_count": 24,
           "period": "2026-12-26",
-          "value": 1470807.0
+          "value": 1470787.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-27",
-          "value": 1609339.0
+          "value": 1609323.0
         }
       ],
       "dataset": "generation-col",
@@ -702,7 +702,7 @@
         },
         {
           "day_count": 7,
-          "value": 10527216.0,
+          "value": 10527180.0,
           "week_start": "2026-12-21"
         }
       ]
@@ -1257,12 +1257,12 @@
         {
           "hour_count": 24,
           "period": "2026-12-18",
-          "value": 5149136.0
+          "value": 5149024.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-19",
-          "value": 4767316.0
+          "value": 4767252.0
         },
         {
           "hour_count": 24,
@@ -1287,12 +1287,12 @@
         {
           "hour_count": 24,
           "period": "2026-12-24",
-          "value": 4355954.0
+          "value": 4349718.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-25",
-          "value": 4139593.0
+          "value": 4137315.0
         },
         {
           "hour_count": 24,
@@ -1302,7 +1302,7 @@
         {
           "hour_count": 24,
           "period": "2026-12-27",
-          "value": 4301477.0
+          "value": 4293724.0
         }
       ],
       "dataset": "generation-ng",
@@ -1399,12 +1399,12 @@
         },
         {
           "day_count": 7,
-          "value": 34157759.0,
+          "value": 34157583.0,
           "week_start": "2026-12-14"
         },
         {
           "day_count": 7,
-          "value": 29339867.0,
+          "value": 29323600.0,
           "week_start": "2026-12-21"
         }
       ]
@@ -1989,12 +1989,12 @@
         {
           "hour_count": 24,
           "period": "2026-12-24",
-          "value": 2322609.0
+          "value": 2316045.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-25",
-          "value": 2331406.0
+          "value": 2329208.0
         },
         {
           "hour_count": 24,
@@ -2004,7 +2004,7 @@
         {
           "hour_count": 24,
           "period": "2026-12-27",
-          "value": 2333067.0
+          "value": 2325694.0
         }
       ],
       "dataset": "generation-nuc",
@@ -2106,7 +2106,7 @@
         },
         {
           "day_count": 7,
-          "value": 16297687.0,
+          "value": 16281552.0,
           "week_start": "2026-12-21"
         }
       ]
@@ -2661,7 +2661,7 @@
         {
           "hour_count": 24,
           "period": "2026-12-18",
-          "value": 19556.0
+          "value": 19557.0
         },
         {
           "hour_count": 24,
@@ -2803,7 +2803,7 @@
         },
         {
           "day_count": 7,
-          "value": 107489.0,
+          "value": 107490.0,
           "week_start": "2026-12-14"
         },
         {
@@ -3363,12 +3363,12 @@
         {
           "hour_count": 24,
           "period": "2026-12-18",
-          "value": 170935.0
+          "value": 170914.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-19",
-          "value": 173739.0
+          "value": 173727.0
         },
         {
           "hour_count": 24,
@@ -3393,22 +3393,22 @@
         {
           "hour_count": 24,
           "period": "2026-12-24",
-          "value": 151887.0
+          "value": 150692.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-25",
-          "value": 143077.0
+          "value": 142708.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-26",
-          "value": 158125.0
+          "value": 158278.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-27",
-          "value": 157430.0
+          "value": 156158.0
         }
       ],
       "dataset": "generation-oth",
@@ -3505,12 +3505,12 @@
         },
         {
           "day_count": 7,
-          "value": 1166012.0,
+          "value": 1165979.0,
           "week_start": "2026-12-14"
         },
         {
           "day_count": 7,
-          "value": 1115984.0,
+          "value": 1113301.0,
           "week_start": "2026-12-21"
         }
       ]
@@ -4065,7 +4065,7 @@
         {
           "hour_count": 24,
           "period": "2026-12-18",
-          "value": 644893.0
+          "value": 644868.0
         },
         {
           "hour_count": 24,
@@ -4095,22 +4095,22 @@
         {
           "hour_count": 24,
           "period": "2026-12-24",
-          "value": 546736.0
+          "value": 546723.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-25",
-          "value": 652275.0
+          "value": 651972.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-26",
-          "value": 613330.0
+          "value": 613270.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-27",
-          "value": 655104.0
+          "value": 654978.0
         }
       ],
       "dataset": "generation-sun",
@@ -4207,12 +4207,12 @@
         },
         {
           "day_count": 7,
-          "value": 4346303.0,
+          "value": 4346278.0,
           "week_start": "2026-12-14"
         },
         {
           "day_count": 7,
-          "value": 3978366.0,
+          "value": 3977864.0,
           "week_start": "2026-12-21"
         }
       ]
@@ -5469,12 +5469,12 @@
         {
           "hour_count": 24,
           "period": "2026-12-18",
-          "value": 608907.0
+          "value": 609190.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-19",
-          "value": 565962.0
+          "value": 566131.0
         },
         {
           "hour_count": 24,
@@ -5499,22 +5499,22 @@
         {
           "hour_count": 24,
           "period": "2026-12-24",
-          "value": 633179.0
+          "value": 631384.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-25",
-          "value": 582563.0
+          "value": 581951.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-26",
-          "value": 570424.0
+          "value": 570386.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-27",
-          "value": 589898.0
+          "value": 587680.0
         }
       ],
       "dataset": "generation-wat",
@@ -5611,12 +5611,12 @@
         },
         {
           "day_count": 7,
-          "value": 4321335.0,
+          "value": 4321787.0,
           "week_start": "2026-12-14"
         },
         {
           "day_count": 7,
-          "value": 4247771.0,
+          "value": 4243108.0,
           "week_start": "2026-12-21"
         }
       ]
@@ -6171,12 +6171,12 @@
         {
           "hour_count": 24,
           "period": "2026-12-18",
-          "value": 1343790.0
+          "value": 1343504.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-19",
-          "value": 1439011.0
+          "value": 1438911.0
         },
         {
           "hour_count": 24,
@@ -6201,12 +6201,12 @@
         {
           "hour_count": 24,
           "period": "2026-12-24",
-          "value": 2094582.0
+          "value": 2090673.0
         },
         {
           "hour_count": 24,
           "period": "2026-12-25",
-          "value": 2069453.0
+          "value": 2068695.0
         },
         {
           "hour_count": 24,
@@ -6216,7 +6216,7 @@
         {
           "hour_count": 24,
           "period": "2026-12-27",
-          "value": 1399492.0
+          "value": 1398299.0
         }
       ],
       "dataset": "generation-wnd",
@@ -6313,12 +6313,12 @@
         },
         {
           "day_count": 7,
-          "value": 10146074.0,
+          "value": 10145688.0,
           "week_start": "2026-12-14"
         },
         {
           "day_count": 7,
-          "value": 14276201.0,
+          "value": 14270341.0,
           "week_start": "2026-12-21"
         }
       ]
@@ -6332,33 +6332,33 @@
   "kind": "actual",
   "latest": {
     "by_fuel_mwh": {
-      "COL": 1609339.0,
-      "NG": 4301477.0,
-      "NUC": 2333067.0,
+      "COL": 1609323.0,
+      "NG": 4293724.0,
+      "NUC": 2325694.0,
       "OIL": 6716.0,
-      "OTH": 157430.0,
-      "SUN": 655104.0,
+      "OTH": 156158.0,
+      "SUN": 654978.0,
       "UNK": 0.0,
-      "WAT": 589898.0,
-      "WND": 1399492.0
+      "WAT": 587680.0,
+      "WND": 1398299.0
     },
     "period": "2026-12-27",
     "share": {
-      "COL": 0.14560829,
-      "NG": 0.38918508,
-      "NUC": 0.21108909,
-      "OIL": 0.00060764,
-      "OTH": 0.01424381,
-      "SUN": 0.0592719,
+      "COL": 0.14587016,
+      "NG": 0.38918613,
+      "NUC": 0.21080252,
+      "OIL": 0.00060874,
+      "OTH": 0.01415427,
+      "SUN": 0.05936766,
       "UNK": 0.0,
-      "WAT": 0.05337225,
-      "WND": 0.12662195
+      "WAT": 0.05326772,
+      "WND": 0.12674279
     },
-    "total_mwh": 11052523.0
+    "total_mwh": 11032572.0
   },
   "schema_version": 1,
-  "source_evidence": "data/electricity/official/eia-electricity-ccc6630c17c4d5e4.json",
-  "source_evidence_sha256": "8ffc149b7eaa35e845b0b4f741fb9e3e1f7b951d40a6aa673147860edda7243d",
+  "source_evidence": "data/electricity/official/eia-electricity-bed0b21e05ba0054.json",
+  "source_evidence_sha256": "e1d32b2cc0e1ac251ed50e17b0c2763959776b052a58273ae001937a709d9c23",
   "source_url": "https://www.eia.gov/opendata/bulk/EBA.zip",
   "unit": "megawatthours"
 }
