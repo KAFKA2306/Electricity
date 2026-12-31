@@ -2,216 +2,192 @@
   "comparison_scope": "Same series, unit, and daily period present in both consecutive canonical snapshots. Rolling-window entry or expiry is not treated as a data revision.",
   "datasets": {
     "demand": {
-      "current_source_evidence": "data/electricity/official/eia-electricity-3b649be328e86f2c.json",
-      "current_source_evidence_sha256": "242edb2f2d4418d716ac17138d8fb4dab6819f7f53b8e454e18287144c949d4d",
+      "current_source_evidence": "data/electricity/official/eia-electricity-3ed989ef8d08a656.json",
+      "current_source_evidence_sha256": "de2b886b3ad6dcdd45a6b05482abb04895cbe3bf0c9d465ddbeaa6133a96cd78",
       "overlap_period_count": 118,
-      "previous_source_evidence": "data/electricity/official/eia-electricity-bed0b21e05ba0054.json",
-      "previous_source_evidence_sha256": "e1d32b2cc0e1ac251ed50e17b0c2763959776b052a58273ae001937a709d9c23",
+      "previous_source_evidence": "data/electricity/official/eia-electricity-3b649be328e86f2c.json",
+      "previous_source_evidence_sha256": "242edb2f2d4418d716ac17138d8fb4dab6819f7f53b8e454e18287144c949d4d",
       "revision_count": 12,
       "revisions": [
         {
-          "after": 10788058.339,
-          "before": 10788069.339,
-          "delta": -11.0,
-          "period": "2026-11-14"
-        },
-        {
-          "after": 10668408.271,
-          "before": 10668430.271,
-          "delta": -22.0,
+          "after": 10668409.271,
+          "before": 10668408.271,
+          "delta": 1.0,
           "period": "2026-11-15"
         },
         {
-          "after": 11927227.122,
-          "before": 11927195.658,
-          "delta": 31.464,
+          "after": 11927538.122,
+          "before": 11927227.122,
+          "delta": 311.0,
           "period": "2026-12-19"
         },
         {
-          "after": 11735231.77,
-          "before": 11735324.23,
-          "delta": -92.46,
+          "after": 11734995.363,
+          "before": 11735231.77,
+          "delta": -236.407,
           "period": "2026-12-20"
         },
         {
-          "after": 11697648.35,
-          "before": 11672084.35,
-          "delta": 25564.0,
+          "after": 11697170.515,
+          "before": 11697648.35,
+          "delta": -477.835,
           "period": "2026-12-21"
         },
         {
-          "after": 11709735.97,
-          "before": 11705517.97,
-          "delta": 4218.0,
+          "after": 11729457.97,
+          "before": 11709735.97,
+          "delta": 19722.0,
           "period": "2026-12-22"
         },
         {
-          "after": 11656812.75,
-          "before": 11656856.75,
-          "delta": -44.0,
+          "after": 11661716.75,
+          "before": 11656812.75,
+          "delta": 4904.0,
           "period": "2026-12-23"
         },
         {
-          "after": 11772435.65,
-          "before": 11772482.65,
-          "delta": -47.0,
+          "after": 11773244.65,
+          "before": 11772435.65,
+          "delta": 809.0,
           "period": "2026-12-24"
         },
         {
-          "after": 11628874.24,
-          "before": 11628397.24,
-          "delta": 477.0,
+          "after": 11629562.24,
+          "before": 11628874.24,
+          "delta": 688.0,
           "period": "2026-12-25"
         },
         {
-          "after": 11551503.11,
-          "before": 11551539.11,
-          "delta": -36.0,
+          "after": 11552357.11,
+          "before": 11551503.11,
+          "delta": 854.0,
           "period": "2026-12-26"
         },
         {
-          "after": 11307459.17,
-          "before": 11307280.17,
-          "delta": 179.0,
+          "after": 11308207.17,
+          "before": 11307459.17,
+          "delta": 748.0,
           "period": "2026-12-27"
         },
         {
-          "after": 11895983.94,
-          "before": 11944603.832,
-          "delta": -48619.892,
+          "after": 11893757.94,
+          "before": 11895983.94,
+          "delta": -2226.0,
           "period": "2026-12-28"
+        },
+        {
+          "after": 12156571.12,
+          "before": 12205691.825,
+          "delta": -49120.705,
+          "period": "2026-12-29"
         }
       ],
       "series_id": "EBA.US48-ALL.D.H",
       "unit": "megawatthours"
     },
     "generation": {
-      "current_source_evidence": "data/electricity/official/eia-electricity-3b649be328e86f2c.json",
-      "current_source_evidence_sha256": "242edb2f2d4418d716ac17138d8fb4dab6819f7f53b8e454e18287144c949d4d",
+      "current_source_evidence": "data/electricity/official/eia-electricity-3ed989ef8d08a656.json",
+      "current_source_evidence_sha256": "de2b886b3ad6dcdd45a6b05482abb04895cbe3bf0c9d465ddbeaa6133a96cd78",
       "overlap_period_count": 118,
-      "previous_source_evidence": "data/electricity/official/eia-electricity-bed0b21e05ba0054.json",
-      "previous_source_evidence_sha256": "e1d32b2cc0e1ac251ed50e17b0c2763959776b052a58273ae001937a709d9c23",
-      "revision_count": 9,
+      "previous_source_evidence": "data/electricity/official/eia-electricity-3b649be328e86f2c.json",
+      "previous_source_evidence_sha256": "242edb2f2d4418d716ac17138d8fb4dab6819f7f53b8e454e18287144c949d4d",
+      "revision_count": 10,
       "revisions": [
         {
-          "after": 11792153.123,
-          "before": 11792121.658,
-          "delta": 31.465,
-          "period": "2026-12-19"
+          "after": 10560728.271,
+          "before": 10560727.271,
+          "delta": 1.0,
+          "period": "2026-11-15"
         },
         {
-          "after": 11543721.77,
-          "before": 11543814.23,
-          "delta": -92.46,
+          "after": 11543485.362,
+          "before": 11543721.77,
+          "delta": -236.408,
           "period": "2026-12-20"
         },
         {
-          "after": 11528168.35,
-          "before": 11502631.35,
-          "delta": 25537.0,
+          "after": 11527690.515,
+          "before": 11528168.35,
+          "delta": -477.835,
           "period": "2026-12-21"
         },
         {
-          "after": 11569116.97,
-          "before": 11565029.97,
-          "delta": 4087.0,
+          "after": 11588915.97,
+          "before": 11569116.97,
+          "delta": 19799.0,
           "period": "2026-12-22"
         },
         {
-          "after": 11494056.75,
-          "before": 11494057.75,
-          "delta": -1.0,
+          "after": 11498960.75,
+          "before": 11494056.75,
+          "delta": 4904.0,
           "period": "2026-12-23"
         },
         {
-          "after": 11612967.65,
-          "before": 11612966.65,
-          "delta": 1.0,
+          "after": 11613776.65,
+          "before": 11612967.65,
+          "delta": 809.0,
           "period": "2026-12-24"
         },
         {
-          "after": 11453059.24,
-          "before": 11472705.24,
-          "delta": -19646.0,
+          "after": 11453747.24,
+          "before": 11453059.24,
+          "delta": 688.0,
           "period": "2026-12-25"
         },
         {
-          "after": 11341762.11,
-          "before": 11349588.11,
-          "delta": -7826.0,
+          "after": 11323193.11,
+          "before": 11341762.11,
+          "delta": -18569.0,
           "period": "2026-12-26"
         },
         {
-          "after": 11080306.17,
-          "before": 11080085.17,
-          "delta": 221.0,
+          "after": 11074334.17,
+          "before": 11080306.17,
+          "delta": -5972.0,
           "period": "2026-12-27"
+        },
+        {
+          "after": 11655580.94,
+          "before": 11657764.94,
+          "delta": -2184.0,
+          "period": "2026-12-28"
         }
       ],
       "series_id": "EBA.US48-ALL.NG.H",
       "unit": "megawatthours"
     },
     "interchange": {
-      "current_source_evidence": "data/electricity/official/eia-electricity-3b649be328e86f2c.json",
-      "current_source_evidence_sha256": "242edb2f2d4418d716ac17138d8fb4dab6819f7f53b8e454e18287144c949d4d",
+      "current_source_evidence": "data/electricity/official/eia-electricity-3ed989ef8d08a656.json",
+      "current_source_evidence_sha256": "de2b886b3ad6dcdd45a6b05482abb04895cbe3bf0c9d465ddbeaa6133a96cd78",
       "overlap_period_count": 118,
-      "previous_source_evidence": "data/electricity/official/eia-electricity-bed0b21e05ba0054.json",
-      "previous_source_evidence_sha256": "e1d32b2cc0e1ac251ed50e17b0c2763959776b052a58273ae001937a709d9c23",
-      "revision_count": 9,
+      "previous_source_evidence": "data/electricity/official/eia-electricity-3b649be328e86f2c.json",
+      "previous_source_evidence_sha256": "242edb2f2d4418d716ac17138d8fb4dab6819f7f53b8e454e18287144c949d4d",
+      "revision_count": 4,
       "revisions": [
         {
-          "after": -105620.0,
-          "before": -105631.0,
-          "delta": 11.0,
-          "period": "2026-11-14"
-        },
-        {
-          "after": -101514.0,
-          "before": -101536.0,
-          "delta": 22.0,
-          "period": "2026-11-15"
-        },
-        {
-          "after": -183053.0,
-          "before": -183026.0,
-          "delta": -27.0,
-          "period": "2026-12-21"
-        },
-        {
-          "after": -173032.0,
-          "before": -172901.0,
-          "delta": -131.0,
+          "after": -172955.0,
+          "before": -173032.0,
+          "delta": 77.0,
           "period": "2026-12-22"
         },
         {
-          "after": -152223.0,
-          "before": -152266.0,
-          "delta": 43.0,
-          "period": "2026-12-23"
-        },
-        {
-          "after": -222624.0,
-          "before": -222672.0,
-          "delta": 48.0,
-          "period": "2026-12-24"
-        },
-        {
-          "after": -240846.0,
-          "before": -220713.0,
-          "delta": -20133.0,
-          "period": "2026-12-25"
-        },
-        {
-          "after": -234411.0,
-          "before": -227757.0,
-          "delta": -6654.0,
+          "after": -255946.0,
+          "before": -234411.0,
+          "delta": -21535.0,
           "period": "2026-12-26"
         },
         {
-          "after": -196562.0,
-          "before": -196604.0,
-          "delta": 42.0,
+          "after": -203282.0,
+          "before": -196562.0,
+          "delta": -6720.0,
           "period": "2026-12-27"
+        },
+        {
+          "after": -208085.0,
+          "before": -208127.0,
+          "delta": 42.0,
+          "period": "2026-12-28"
         }
       ],
       "series_id": "EBA.US48-ALL.TI.H",
@@ -220,5 +196,5 @@
   },
   "publisher": "U.S. Energy Information Administration",
   "schema_version": 1,
-  "total_revision_count": 30
+  "total_revision_count": 26
 }
