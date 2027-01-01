@@ -100,8 +100,8 @@
     "net_summer_capacity_mw": 266168.5
   },
   "schema_version": 1,
-  "source_evidence": "data/electricity/official/eia-electricity-3ed989ef8d08a656.json",
-  "source_evidence_sha256": "de2b886b3ad6dcdd45a6b05482abb04895cbe3bf0c9d465ddbeaa6133a96cd78",
+  "source_evidence": "data/electricity/official/eia-electricity-281c41796ffe9ef5.json",
+  "source_evidence_sha256": "8027ecaf6efe6eb4c81551c6cc0011255665a0fd924bf11e8d3518a9bc526293",
   "source_url": "https://www.eia.gov/electricity/data/eia860m/xls/november_generator2026.xlsx",
   "unit": "MW"
 }
